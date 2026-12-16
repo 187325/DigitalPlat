@@ -1,0 +1,25 @@
+# 本地敏感配置与登录态（绝对不要提交）
+config.json
+config.local.json
+data/
+logs/
+recon/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本机编辑器/系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 自动登录生成的浏览器目录
+.chrome_profile/
+.chrome_cdp_profile/
+.browser_profile/
+.browser_profile2/
